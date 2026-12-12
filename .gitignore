@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local machine report
+hardware_report.json
+
+# Local model/cache
+.cache/
+models/
+*.gguf
+
+# Local research data
+data/raw/
+data/processed/*.npy
+data/processed/*.jsonl
+data/processed/ingestion_report.json
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
