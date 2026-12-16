@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import time
 from typing import Any, Protocol
 
 from researchiq.retrieval.bm25 import BM25Index
@@ -95,26 +96,37 @@ class HybridRetriever:
         self.reranker = reranker
         self.rrf_k = rrf_k
 
-    def search(
+    def search_with_timings(
         self,
         query: str,
         top_k: int = 5,
         candidate_k: int = 20,
-    ) -> list[dict[str, Any]]:
+    ) -> tuple[list[dict[str, Any]], dict[str, float]]:
+        """Search and return per-stage timings for observability."""
         if top_k <= 0 or candidate_k <= 0:
             raise ValueError("top_k and candidate_k must be greater than zero")
 
+        started = time.perf_counter()
         bm25_results = self.bm25.search(query, top_k=candidate_k)
-        dense_results = self.dense.search(query, top_k=candidate_k)
+        dense_results = (
+            self.dense.search(query, top_k=candidate_k)
+            if self.dense is not None
+            else []
+        )
         candidates = reciprocal_rank_fusion(
             [bm25_results, dense_results],
             k=self.rrf_k,
             top_k=candidate_k,
         )
+        retrieval_ms = (time.perf_counter() - started) * 1000
 
         if not candidates or self.reranker is None:
-            return candidates[:top_k]
+            return candidates[:top_k], {
+                "retrieval_ms": round(retrieval_ms, 3),
+                "rerank_ms": 0.0,
+            }
 
+        rerank_started = time.perf_counter()
         rerank_scores = self.reranker.score(
             query, [c["text"] for c in candidates]
         )
@@ -123,4 +135,19 @@ class HybridRetriever:
             reranked.append({**item, "score": round(float(s), 4)})
 
         reranked.sort(key=lambda item: item["score"], reverse=True)
-        return reranked[:top_k]
+        rerank_ms = (time.perf_counter() - rerank_started) * 1000
+        return reranked[:top_k], {
+            "retrieval_ms": round(retrieval_ms, 3),
+            "rerank_ms": round(rerank_ms, 3),
+        }
+
+    def search(
+        self,
+        query: str,
+        top_k: int = 5,
+        candidate_k: int = 20,
+    ) -> list[dict[str, Any]]:
+        results, _ = self.search_with_timings(
+            query, top_k=top_k, candidate_k=candidate_k
+        )
+        return results

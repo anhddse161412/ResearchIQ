@@ -40,3 +40,36 @@ def post_ask(
     )
     response.raise_for_status()
     return response.json()
+
+
+def list_papers(base_url: str, timeout: float = 10.0) -> list[dict[str, Any]]:
+    response = httpx.get(f"{base_url.rstrip('/')}/papers", timeout=timeout)
+    response.raise_for_status()
+    return response.json().get("papers", [])
+
+
+def post_analyze(
+    base_url: str,
+    document_id: str,
+    timeout: float = 180.0,
+) -> dict[str, Any]:
+    response = httpx.post(
+        f"{base_url.rstrip('/')}/papers/{document_id}/analyze",
+        timeout=timeout,
+    )
+    response.raise_for_status()
+    return response.json()
+
+
+def post_compare(
+    base_url: str,
+    document_ids: list[str],
+    timeout: float = 300.0,
+) -> dict[str, Any]:
+    response = httpx.post(
+        f"{base_url.rstrip('/')}/papers/compare",
+        json={"document_ids": document_ids},
+        timeout=timeout,
+    )
+    response.raise_for_status()
+    return response.json()

@@ -1,0 +1,3590 @@
+{
+  "meta": {
+    "generated_at": "2026-12-16T15:36:03+00:00",
+    "chunk_count": 74,
+    "embedding_model": "all-MiniLM-L6-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
+  "ks": [
+    5,
+    10
+  ],
+  "num_queries": 25,
+  "categories": [
+    "acronym",
+    "comparison",
+    "conceptual",
+    "exact_keyword",
+    "paraphrase"
+  ],
+  "retrievers": {
+    "bm25": {
+      "metrics": {
+        "5": {
+          "recall@5": 0.6333,
+          "mrr": 0.542,
+          "ndcg@5": 0.513
+        },
+        "10": {
+          "recall@10": 0.85,
+          "mrr": 0.5537,
+          "ndcg@10": 0.5983
+        }
+      },
+      "latency_ms_mean": 0.128,
+      "latency_ms_p95": 0.187,
+      "by_category": {
+        "acronym": {
+          "5": {
+            "recall@5": 0.7,
+            "mrr": 0.64,
+            "ndcg@5": 0.602
+          },
+          "10": {
+            "recall@10": 0.9,
+            "mrr": 0.665,
+            "ndcg@10": 0.6651
+          }
+        },
+        "comparison": {
+          "5": {
+            "recall@5": 0.7,
+            "mrr": 0.5833,
+            "ndcg@5": 0.5534
+          },
+          "10": {
+            "recall@10": 0.95,
+            "mrr": 0.5833,
+            "ndcg@10": 0.6587
+          }
+        },
+        "conceptual": {
+          "5": {
+            "recall@5": 0.4333,
+            "mrr": 0.38,
+            "ndcg@5": 0.3398
+          },
+          "10": {
+            "recall@10": 0.6333,
+            "mrr": 0.38,
+            "ndcg@10": 0.4265
+          }
+        },
+        "exact_keyword": {
+          "5": {
+            "recall@5": 0.8667,
+            "mrr": 0.75,
+            "ndcg@5": 0.7595
+          },
+          "10": {
+            "recall@10": 1.0,
+            "mrr": 0.75,
+            "ndcg@10": 0.8225
+          }
+        },
+        "paraphrase": {
+          "5": {
+            "recall@5": 0.4667,
+            "mrr": 0.3567,
+            "ndcg@5": 0.3105
+          },
+          "10": {
+            "recall@10": 0.7667,
+            "mrr": 0.39,
+            "ndcg@10": 0.4186
+          }
+        }
+      },
+      "failure_cases": [
+        {
+          "query_id": "q007",
+          "query": "What is OWAMP used for in the perfSONAR mesh?",
+          "category": "acronym",
+          "recall@10": 0.5,
+          "rr": 0.2,
+          "rationale": "Manually labelled relevant chunks: [7, 8]"
+        },
+        {
+          "query_id": "q011",
+          "query": "How does the system detect anomalies from active measurements in the research network?",
+          "category": "conceptual",
+          "recall@10": 0.25,
+          "rr": 0.25,
+          "rationale": "Manually labelled relevant chunks: [2, 5, 6, 9]"
+        },
+        {
+          "query_id": "q012",
+          "query": "How is a network fault localized to a path element using traceroute data?",
+          "category": "conceptual",
+          "recall@10": 0.25,
+          "rr": 0.25,
+          "rationale": "Manually labelled relevant chunks: [13, 19, 20, 21]"
+        },
+        {
+          "query_id": "q013",
+          "query": "Why is the network anomaly system evaluated against operator tickets and planted faults?",
+          "category": "conceptual",
+          "recall@10": 0.6667,
+          "rr": 0.2,
+          "rationale": "Manually labelled relevant chunks: [25, 26, 32]"
+        },
+        {
+          "query_id": "q016",
+          "query": "How can a research network narrow down where packet loss is happening without owning the infrastructure?",
+          "category": "paraphrase",
+          "recall@10": 0.3333,
+          "rr": 0.25,
+          "rationale": "Manually labelled relevant chunks: [2, 3, 39]"
+        },
+        {
+          "query_id": "q020",
+          "query": "How is the game state synced when a player moves to a new access point?",
+          "category": "paraphrase",
+          "recall@10": 0.5,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [60, 69]"
+        },
+        {
+          "query_id": "q023",
+          "query": "Compare the Cloud and Edge architectures used for multi-party Pong gaming.",
+          "category": "comparison",
+          "recall@10": 0.75,
+          "rr": 0.3333,
+          "rationale": "Manually labelled relevant chunks: [56, 57, 59, 61]"
+        }
+      ],
+      "per_query": [
+        {
+          "query_id": "q001",
+          "query": "perfSONAR network tomography fault localization active measurements",
+          "category": "exact_keyword",
+          "latency_ms": 0.272,
+          "retrieved_ids": [
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.5,
+              "ndcg@5": 0.2961
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6113
+            }
+          }
+        },
+        {
+          "query_id": "q002",
+          "query": "OWAMP packet loss test cadence per host pair",
+          "category": "exact_keyword",
+          "latency_ms": 0.187,
+          "retrieved_ids": [
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "46319729cace1bb641ea4441b7ce300989171780d0d1ab19f5116e4bf54b97fa",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "facb4b32c9f427af4f7e4f826d0084e2ea18ae450cec3a9587f9044afaad82d0"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q003",
+          "query": "AdvantEDGE Pong web game Multi-access Edge Computing",
+          "category": "exact_keyword",
+          "latency_ms": 0.124,
+          "retrieved_ids": [
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "2a991584d0f39ddebffa21b655ba5998b3817a303b3bf491799de495e6210438",
+            "76cb6890705df20b066685a5afea6a55396d5d5f502b2b3fe849124be7c9158a",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q004",
+          "query": "DeepWalk edge weights traceroute embedding centroid score",
+          "category": "exact_keyword",
+          "latency_ms": 0.089,
+          "retrieved_ids": [
+            "facb4b32c9f427af4f7e4f826d0084e2ea18ae450cec3a9587f9044afaad82d0",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "7b3cc5962c676d66202e12e201eaa2c45554813dafd8d88885ca17ff0d40015f",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q005",
+          "query": "frame lag paddle hit rate direction disagreement score disagreement Pong",
+          "category": "exact_keyword",
+          "latency_ms": 0.098,
+          "retrieved_ids": [
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.25,
+              "ndcg@5": 0.5013
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.25,
+              "ndcg@10": 0.5013
+            }
+          }
+        },
+        {
+          "query_id": "q006",
+          "query": "What does WLCG stand for and what problem affected its site pairs?",
+          "category": "acronym",
+          "latency_ms": 0.162,
+          "retrieved_ids": [
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "58fe6fe191ec1e3aa0dbfe01ff9eee5be0ee9b148c35978bd7a6007f8f1ba363",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "2c6887c3c098cc7f69287dc6b8cfdbe2b21067c3d9f424b727146bb78897c400"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.0,
+              "rr": 0.0,
+              "ndcg@5": 0.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.125,
+              "ndcg@10": 0.3155
+            }
+          }
+        },
+        {
+          "query_id": "q007",
+          "query": "What is OWAMP used for in the perfSONAR mesh?",
+          "category": "acronym",
+          "latency_ms": 0.121,
+          "retrieved_ids": [
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "6c381609f57da259119c4fe588d41241bb239934da080e9725619d01b38547b6",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.2,
+              "ndcg@5": 0.2372
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 0.2,
+              "ndcg@10": 0.2372
+            }
+          }
+        },
+        {
+          "query_id": "q008",
+          "query": "What does RLP mean among the triage outcomes?",
+          "category": "acronym",
+          "latency_ms": 0.091,
+          "retrieved_ids": [
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "58fe6fe191ec1e3aa0dbfe01ff9eee5be0ee9b148c35978bd7a6007f8f1ba363",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "347536c54e0204a14f25e2048663ab87620af48cc73ffcad8456ce5ff454845d",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.9197
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.9197
+            }
+          }
+        },
+        {
+          "query_id": "q009",
+          "query": "What is MEC and how is it used in the Pong experiment?",
+          "category": "acronym",
+          "latency_ms": 0.132,
+          "retrieved_ids": [
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "2a991584d0f39ddebffa21b655ba5998b3817a303b3bf491799de495e6210438",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.8529
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8529
+            }
+          }
+        },
+        {
+          "query_id": "q010",
+          "query": "What role does the UPF play in the distributed gaming architecture?",
+          "category": "acronym",
+          "latency_ms": 0.118,
+          "retrieved_ids": [
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q011",
+          "query": "How does the system detect anomalies from active measurements in the research network?",
+          "category": "conceptual",
+          "latency_ms": 0.135,
+          "retrieved_ids": [
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.25,
+              "rr": 0.25,
+              "ndcg@5": 0.1681
+            },
+            "10": {
+              "recall@10": 0.25,
+              "rr": 0.25,
+              "ndcg@10": 0.1681
+            }
+          }
+        },
+        {
+          "query_id": "q012",
+          "query": "How is a network fault localized to a path element using traceroute data?",
+          "category": "conceptual",
+          "latency_ms": 0.144,
+          "retrieved_ids": [
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.25,
+              "rr": 0.25,
+              "ndcg@5": 0.1681
+            },
+            "10": {
+              "recall@10": 0.25,
+              "rr": 0.25,
+              "ndcg@10": 0.1681
+            }
+          }
+        },
+        {
+          "query_id": "q013",
+          "query": "Why is the network anomaly system evaluated against operator tickets and planted faults?",
+          "category": "conceptual",
+          "latency_ms": 0.139,
+          "retrieved_ids": [
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "2c6887c3c098cc7f69287dc6b8cfdbe2b21067c3d9f424b727146bb78897c400",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.2,
+              "ndcg@5": 0.1815
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 0.2,
+              "ndcg@10": 0.338
+            }
+          }
+        },
+        {
+          "query_id": "q014",
+          "query": "How does distributed edge gaming keep game state consistent between players?",
+          "category": "conceptual",
+          "latency_ms": 0.093,
+          "retrieved_ids": [
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.2,
+              "ndcg@5": 0.1815
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.2,
+              "ndcg@10": 0.4585
+            }
+          }
+        },
+        {
+          "query_id": "q015",
+          "query": "Why does severe asymmetric latency break consistency in the edge architecture?",
+          "category": "conceptual",
+          "latency_ms": 0.104,
+          "retrieved_ids": [
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q016",
+          "query": "How can a research network narrow down where packet loss is happening without owning the infrastructure?",
+          "category": "paraphrase",
+          "latency_ms": 0.146,
+          "retrieved_ids": [
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.25,
+              "ndcg@5": 0.2021
+            },
+            "10": {
+              "recall@10": 0.3333,
+              "rr": 0.25,
+              "ndcg@10": 0.2021
+            }
+          }
+        },
+        {
+          "query_id": "q017",
+          "query": "What happens when a detected path shift is not accompanied by performance degradation?",
+          "category": "paraphrase",
+          "latency_ms": 0.129,
+          "retrieved_ids": [
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.0,
+              "rr": 0.0,
+              "ndcg@5": 0.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.1667,
+              "ndcg@10": 0.3562
+            }
+          }
+        },
+        {
+          "query_id": "q018",
+          "query": "How does the Edge version of Pong perform compared with the Cloud version as latency increases?",
+          "category": "paraphrase",
+          "latency_ms": 0.151,
+          "retrieved_ids": [
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.2,
+              "ndcg@5": 0.2372
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.2,
+              "ndcg@10": 0.4218
+            }
+          }
+        },
+        {
+          "query_id": "q019",
+          "query": "What limitations affect the attribution method in the network anomaly paper?",
+          "category": "paraphrase",
+          "latency_ms": 0.11,
+          "retrieved_ids": [
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "4248e5e5db19249f85b997f193ee1d7339dc2b17e2a801576762b89361918338",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.3333,
+              "ndcg@5": 0.5
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.3333,
+              "ndcg@10": 0.5
+            }
+          }
+        },
+        {
+          "query_id": "q020",
+          "query": "How is the game state synced when a player moves to a new access point?",
+          "category": "paraphrase",
+          "latency_ms": 0.138,
+          "retrieved_ids": [
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 1.0,
+              "ndcg@5": 0.6131
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 1.0,
+              "ndcg@10": 0.6131
+            }
+          }
+        },
+        {
+          "query_id": "q021",
+          "query": "Compare Cloud and Edge frame lag under increasing configured latency.",
+          "category": "comparison",
+          "latency_ms": 0.093,
+          "retrieved_ids": [
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q022",
+          "query": "Compare the detection and localization approach with Pingmesh data-centre tomography.",
+          "category": "comparison",
+          "latency_ms": 0.106,
+          "retrieved_ids": [
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "2a3af0cea94082af299e0382f5d6b6368fecd7f7aadd568c0f66e2b5183f2715",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.3333,
+              "ndcg@5": 0.5438
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.3333,
+              "ndcg@10": 0.5438
+            }
+          }
+        },
+        {
+          "query_id": "q023",
+          "query": "Compare the Cloud and Edge architectures used for multi-party Pong gaming.",
+          "category": "comparison",
+          "latency_ms": 0.103,
+          "retrieved_ids": [
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.3333,
+              "ndcg@5": 0.3462
+            },
+            "10": {
+              "recall@10": 0.75,
+              "rr": 0.3333,
+              "ndcg@10": 0.4694
+            }
+          }
+        },
+        {
+          "query_id": "q024",
+          "query": "Compare the relative delay threshold and packet loss threshold used in reporting.",
+          "category": "comparison",
+          "latency_ms": 0.116,
+          "retrieved_ids": [
+            "39c8604aabbc05e44808f6423d79d2a48637258b4dfea317d435ac931827ad72",
+            "9b4a04ad855f0fdc00bafef3452518aab65cebac8d726ac33a3668f66e96173b",
+            "4570f4efaea769d7da1a2c7faed605a8e9ef77d6e65b24eaa39c974bc84fc7d3",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c",
+            "4248e5e5db19249f85b997f193ee1d7339dc2b17e2a801576762b89361918338",
+            "485afd1111c8c3be063c4c6d629db9955b952c0eb787ccd464e76dbb12be755f",
+            "14f2d4ea2dadb2901b4e50d80797bde299112535d25cb13a36d82b113aa93043",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+            "f78d70362c3671d92afba1ac845bc6921b5f5406ae44aea7c2275db95ba356be"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 1.0,
+              "ndcg@5": 0.6131
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.7977
+            }
+          }
+        },
+        {
+          "query_id": "q025",
+          "query": "Compare how Cloud and Edge Pong behave under asymmetric latency and jitter.",
+          "category": "comparison",
+          "latency_ms": 0.101,
+          "retrieved_ids": [
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.25,
+              "ndcg@5": 0.2641
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.25,
+              "ndcg@10": 0.4825
+            }
+          }
+        }
+      ]
+    },
+    "dense": {
+      "metrics": {
+        "5": {
+          "recall@5": 0.68,
+          "mrr": 0.6993,
+          "ndcg@5": 0.5914
+        },
+        "10": {
+          "recall@10": 0.8133,
+          "mrr": 0.6993,
+          "ndcg@10": 0.6532
+        }
+      },
+      "latency_ms_mean": 7035.603,
+      "latency_ms_p95": 11.658,
+      "by_category": {
+        "acronym": {
+          "5": {
+            "recall@5": 0.5667,
+            "mrr": 0.55,
+            "ndcg@5": 0.496
+          },
+          "10": {
+            "recall@10": 0.5667,
+            "mrr": 0.55,
+            "ndcg@10": 0.496
+          }
+        },
+        "comparison": {
+          "5": {
+            "recall@5": 0.7,
+            "mrr": 0.9,
+            "ndcg@5": 0.6925
+          },
+          "10": {
+            "recall@10": 0.85,
+            "mrr": 0.9,
+            "ndcg@10": 0.764
+          }
+        },
+        "conceptual": {
+          "5": {
+            "recall@5": 0.5,
+            "mrr": 0.74,
+            "ndcg@5": 0.4677
+          },
+          "10": {
+            "recall@10": 0.7167,
+            "mrr": 0.74,
+            "ndcg@10": 0.5723
+          }
+        },
+        "exact_keyword": {
+          "5": {
+            "recall@5": 0.7667,
+            "mrr": 0.69,
+            "ndcg@5": 0.6731
+          },
+          "10": {
+            "recall@10": 0.9333,
+            "mrr": 0.69,
+            "ndcg@10": 0.7474
+          }
+        },
+        "paraphrase": {
+          "5": {
+            "recall@5": 0.8667,
+            "mrr": 0.6167,
+            "ndcg@5": 0.6279
+          },
+          "10": {
+            "recall@10": 1.0,
+            "mrr": 0.6167,
+            "ndcg@10": 0.6864
+          }
+        }
+      },
+      "failure_cases": [
+        {
+          "query_id": "q001",
+          "query": "perfSONAR network tomography fault localization active measurements",
+          "category": "exact_keyword",
+          "recall@10": 0.6667,
+          "rr": 0.2,
+          "rationale": "Manually labelled relevant chunks: [1, 2, 5]"
+        },
+        {
+          "query_id": "q007",
+          "query": "What is OWAMP used for in the perfSONAR mesh?",
+          "category": "acronym",
+          "recall@10": 0.0,
+          "rr": 0.0,
+          "rationale": "Manually labelled relevant chunks: [7, 8]"
+        },
+        {
+          "query_id": "q008",
+          "query": "What does RLP mean among the triage outcomes?",
+          "category": "acronym",
+          "recall@10": 0.5,
+          "rr": 0.25,
+          "rationale": "Manually labelled relevant chunks: [10, 11]"
+        },
+        {
+          "query_id": "q009",
+          "query": "What is MEC and how is it used in the Pong experiment?",
+          "category": "acronym",
+          "recall@10": 0.3333,
+          "rr": 0.5,
+          "rationale": "Manually labelled relevant chunks: [55, 56, 57]"
+        },
+        {
+          "query_id": "q011",
+          "query": "How does the system detect anomalies from active measurements in the research network?",
+          "category": "conceptual",
+          "recall@10": 0.75,
+          "rr": 0.2,
+          "rationale": "Manually labelled relevant chunks: [2, 5, 6, 9]"
+        },
+        {
+          "query_id": "q012",
+          "query": "How is a network fault localized to a path element using traceroute data?",
+          "category": "conceptual",
+          "recall@10": 0.5,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [13, 19, 20, 21]"
+        },
+        {
+          "query_id": "q013",
+          "query": "Why is the network anomaly system evaluated against operator tickets and planted faults?",
+          "category": "conceptual",
+          "recall@10": 0.6667,
+          "rr": 0.5,
+          "rationale": "Manually labelled relevant chunks: [25, 26, 32]"
+        },
+        {
+          "query_id": "q014",
+          "query": "How does distributed edge gaming keep game state consistent between players?",
+          "category": "conceptual",
+          "recall@10": 0.6667,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [59, 60, 62]"
+        },
+        {
+          "query_id": "q023",
+          "query": "Compare the Cloud and Edge architectures used for multi-party Pong gaming.",
+          "category": "comparison",
+          "recall@10": 0.75,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [56, 57, 59, 61]"
+        },
+        {
+          "query_id": "q024",
+          "query": "Compare the relative delay threshold and packet loss threshold used in reporting.",
+          "category": "comparison",
+          "recall@10": 0.5,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [22, 24]"
+        }
+      ],
+      "per_query": [
+        {
+          "query_id": "q001",
+          "query": "perfSONAR network tomography fault localization active measurements",
+          "category": "exact_keyword",
+          "latency_ms": 175647.638,
+          "retrieved_ids": [
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "8e04cfe346ec48ea8b6a70c5017da71ddc71725373a428f772a64a7d82b1e86c",
+            "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.2,
+              "ndcg@5": 0.1815
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 0.2,
+              "ndcg@10": 0.3487
+            }
+          }
+        },
+        {
+          "query_id": "q002",
+          "query": "OWAMP packet loss test cadence per host pair",
+          "category": "exact_keyword",
+          "latency_ms": 10.002,
+          "retrieved_ids": [
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "485afd1111c8c3be063c4c6d629db9955b952c0eb787ccd464e76dbb12be755f",
+            "2a3af0cea94082af299e0382f5d6b6368fecd7f7aadd568c0f66e2b5183f2715",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "c1e1575073f60fc5d0931fb8312467c2a64df8dc2f64858ad7964d5de3bfcbc3"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q003",
+          "query": "AdvantEDGE Pong web game Multi-access Edge Computing",
+          "category": "exact_keyword",
+          "latency_ms": 9.479,
+          "retrieved_ids": [
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "2a991584d0f39ddebffa21b655ba5998b3817a303b3bf491799de495e6210438",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.9197
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.9197
+            }
+          }
+        },
+        {
+          "query_id": "q004",
+          "query": "DeepWalk edge weights traceroute embedding centroid score",
+          "category": "exact_keyword",
+          "latency_ms": 9.931,
+          "retrieved_ids": [
+            "facb4b32c9f427af4f7e4f826d0084e2ea18ae450cec3a9587f9044afaad82d0",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "347536c54e0204a14f25e2048663ab87620af48cc73ffcad8456ce5ff454845d",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c",
+            "4ca1914e908a283b3b70b80e6607bb8b7276815daa8b70528da3bc0da0ea83a7",
+            "a655104370eca8312dac8ba2346d8b47c759970bb91c3f57c2bd5f2593da40af",
+            "83f90c0964d5e347dc8f16854c0f7503dedd54457a517cc96a00464253446772"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q005",
+          "query": "frame lag paddle hit rate direction disagreement score disagreement Pong",
+          "category": "exact_keyword",
+          "latency_ms": 9.858,
+          "retrieved_ids": [
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.25,
+              "ndcg@5": 0.2641
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.25,
+              "ndcg@10": 0.4685
+            }
+          }
+        },
+        {
+          "query_id": "q006",
+          "query": "What does WLCG stand for and what problem affected its site pairs?",
+          "category": "acronym",
+          "latency_ms": 9.519,
+          "retrieved_ids": [
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "c1e1575073f60fc5d0931fb8312467c2a64df8dc2f64858ad7964d5de3bfcbc3",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "347536c54e0204a14f25e2048663ab87620af48cc73ffcad8456ce5ff454845d",
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q007",
+          "query": "What is OWAMP used for in the perfSONAR mesh?",
+          "category": "acronym",
+          "latency_ms": 10.408,
+          "retrieved_ids": [
+            "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "8e04cfe346ec48ea8b6a70c5017da71ddc71725373a428f772a64a7d82b1e86c",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.0,
+              "rr": 0.0,
+              "ndcg@5": 0.0
+            },
+            "10": {
+              "recall@10": 0.0,
+              "rr": 0.0,
+              "ndcg@10": 0.0
+            }
+          }
+        },
+        {
+          "query_id": "q008",
+          "query": "What does RLP mean among the triage outcomes?",
+          "category": "acronym",
+          "latency_ms": 11.078,
+          "retrieved_ids": [
+            "4570f4efaea769d7da1a2c7faed605a8e9ef77d6e65b24eaa39c974bc84fc7d3",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.25,
+              "ndcg@5": 0.2641
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 0.25,
+              "ndcg@10": 0.2641
+            }
+          }
+        },
+        {
+          "query_id": "q009",
+          "query": "What is MEC and how is it used in the Pong experiment?",
+          "category": "acronym",
+          "latency_ms": 9.769,
+          "retrieved_ids": [
+            "6edde16a73a9c6f4a220cec28c216916c3633cc713fd68c3f1102faab1a0053f",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "76cb6890705df20b066685a5afea6a55396d5d5f502b2b3fe849124be7c9158a",
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "83f90c0964d5e347dc8f16854c0f7503dedd54457a517cc96a00464253446772",
+            "2a991584d0f39ddebffa21b655ba5998b3817a303b3bf491799de495e6210438",
+            "8e04cfe346ec48ea8b6a70c5017da71ddc71725373a428f772a64a7d82b1e86c"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.5,
+              "ndcg@5": 0.2961
+            },
+            "10": {
+              "recall@10": 0.3333,
+              "rr": 0.5,
+              "ndcg@10": 0.2961
+            }
+          }
+        },
+        {
+          "query_id": "q010",
+          "query": "What role does the UPF play in the distributed gaming architecture?",
+          "category": "acronym",
+          "latency_ms": 9.669,
+          "retrieved_ids": [
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.9197
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.9197
+            }
+          }
+        },
+        {
+          "query_id": "q011",
+          "query": "How does the system detect anomalies from active measurements in the research network?",
+          "category": "conceptual",
+          "latency_ms": 10.219,
+          "retrieved_ids": [
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.25,
+              "rr": 0.2,
+              "ndcg@5": 0.151
+            },
+            "10": {
+              "recall@10": 0.75,
+              "rr": 0.2,
+              "ndcg@10": 0.387
+            }
+          }
+        },
+        {
+          "query_id": "q012",
+          "query": "How is a network fault localized to a path element using traceroute data?",
+          "category": "conceptual",
+          "latency_ms": 10.71,
+          "retrieved_ids": [
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "347536c54e0204a14f25e2048663ab87620af48cc73ffcad8456ce5ff454845d",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "46319729cace1bb641ea4441b7ce300989171780d0d1ab19f5116e4bf54b97fa",
+            "facb4b32c9f427af4f7e4f826d0084e2ea18ae450cec3a9587f9044afaad82d0"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.25,
+              "rr": 1.0,
+              "ndcg@5": 0.3904
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 1.0,
+              "ndcg@10": 0.5294
+            }
+          }
+        },
+        {
+          "query_id": "q013",
+          "query": "Why is the network anomaly system evaluated against operator tickets and planted faults?",
+          "category": "conceptual",
+          "latency_ms": 10.558,
+          "retrieved_ids": [
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "2aac5101441c9f3ee02a358692129638e0e3ec4f589425ea01664c8b7b2ec0a0",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "2c6887c3c098cc7f69287dc6b8cfdbe2b21067c3d9f424b727146bb78897c400",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.5,
+              "ndcg@5": 0.2961
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 0.5,
+              "ndcg@10": 0.4441
+            }
+          }
+        },
+        {
+          "query_id": "q014",
+          "query": "How does distributed edge gaming keep game state consistent between players?",
+          "category": "conceptual",
+          "latency_ms": 8.8,
+          "retrieved_ids": [
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.6667,
+              "rr": 1.0,
+              "ndcg@5": 0.6508
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 1.0,
+              "ndcg@10": 0.6508
+            }
+          }
+        },
+        {
+          "query_id": "q015",
+          "query": "Why does severe asymmetric latency break consistency in the edge architecture?",
+          "category": "conceptual",
+          "latency_ms": 10.331,
+          "retrieved_ids": [
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.8503
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8503
+            }
+          }
+        },
+        {
+          "query_id": "q016",
+          "query": "How can a research network narrow down where packet loss is happening without owning the infrastructure?",
+          "category": "paraphrase",
+          "latency_ms": 10.207,
+          "retrieved_ids": [
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "2a3af0cea94082af299e0382f5d6b6368fecd7f7aadd568c0f66e2b5183f2715",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.3333,
+              "ndcg@5": 0.2346
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.3333,
+              "ndcg@10": 0.5267
+            }
+          }
+        },
+        {
+          "query_id": "q017",
+          "query": "What happens when a detected path shift is not accompanied by performance degradation?",
+          "category": "paraphrase",
+          "latency_ms": 9.362,
+          "retrieved_ids": [
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c",
+            "39c8604aabbc05e44808f6423d79d2a48637258b4dfea317d435ac931827ad72",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "46319729cace1bb641ea4441b7ce300989171780d0d1ab19f5116e4bf54b97fa",
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q018",
+          "query": "How does the Edge version of Pong perform compared with the Cloud version as latency increases?",
+          "category": "paraphrase",
+          "latency_ms": 11.378,
+          "retrieved_ids": [
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6241
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6241
+            }
+          }
+        },
+        {
+          "query_id": "q019",
+          "query": "What limitations affect the attribution method in the network anomaly paper?",
+          "category": "paraphrase",
+          "latency_ms": 9.311,
+          "retrieved_ids": [
+            "2aac5101441c9f3ee02a358692129638e0e3ec4f589425ea01664c8b7b2ec0a0",
+            "2a3af0cea94082af299e0382f5d6b6368fecd7f7aadd568c0f66e2b5183f2715",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "4ca1914e908a283b3b70b80e6607bb8b7276815daa8b70528da3bc0da0ea83a7",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "358e415e17ea7b4a5042cf5f05e5f5685cab887bd48f1ef7ba068b8fb02fd421"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.25,
+              "ndcg@5": 0.4307
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.25,
+              "ndcg@10": 0.4307
+            }
+          }
+        },
+        {
+          "query_id": "q020",
+          "query": "How is the game state synced when a player moves to a new access point?",
+          "category": "paraphrase",
+          "latency_ms": 10.113,
+          "retrieved_ids": [
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.8503
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8503
+            }
+          }
+        },
+        {
+          "query_id": "q021",
+          "query": "Compare Cloud and Edge frame lag under increasing configured latency.",
+          "category": "comparison",
+          "latency_ms": 9.691,
+          "retrieved_ids": [
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q022",
+          "query": "Compare the detection and localization approach with Pingmesh data-centre tomography.",
+          "category": "comparison",
+          "latency_ms": 10.068,
+          "retrieved_ids": [
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "783f30b76f8557cdf7e2b030946289258f61fe0eea06921d6bea0080a253deb0",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6509
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6509
+            }
+          }
+        },
+        {
+          "query_id": "q023",
+          "query": "Compare the Cloud and Edge architectures used for multi-party Pong gaming.",
+          "category": "comparison",
+          "latency_ms": 10.586,
+          "retrieved_ids": [
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 1.0,
+              "ndcg@5": 0.5856
+            },
+            "10": {
+              "recall@10": 0.75,
+              "rr": 1.0,
+              "ndcg@10": 0.7246
+            }
+          }
+        },
+        {
+          "query_id": "q024",
+          "query": "Compare the relative delay threshold and packet loss threshold used in reporting.",
+          "category": "comparison",
+          "latency_ms": 9.723,
+          "retrieved_ids": [
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "c1e1575073f60fc5d0931fb8312467c2a64df8dc2f64858ad7964d5de3bfcbc3",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441",
+            "783f30b76f8557cdf7e2b030946289258f61fe0eea06921d6bea0080a253deb0"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 1.0,
+              "ndcg@5": 0.6131
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 1.0,
+              "ndcg@10": 0.6131
+            }
+          }
+        },
+        {
+          "query_id": "q025",
+          "query": "Compare how Cloud and Edge Pong behave under asymmetric latency and jitter.",
+          "category": "comparison",
+          "latency_ms": 11.658,
+          "retrieved_ids": [
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 1.0,
+              "ndcg@5": 0.6131
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8316
+            }
+          }
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "5": {
+          "recall@5": 0.7233,
+          "mrr": 0.6613,
+          "ndcg@5": 0.6045
+        },
+        "10": {
+          "recall@10": 0.8667,
+          "mrr": 0.6613,
+          "ndcg@10": 0.6695
+        }
+      },
+      "latency_ms_mean": 10.16,
+      "latency_ms_p95": 11.52,
+      "by_category": {
+        "acronym": {
+          "5": {
+            "recall@5": 0.7667,
+            "mrr": 0.6333,
+            "ndcg@5": 0.58
+          },
+          "10": {
+            "recall@10": 0.7667,
+            "mrr": 0.6333,
+            "ndcg@10": 0.58
+          }
+        },
+        "comparison": {
+          "5": {
+            "recall@5": 0.75,
+            "mrr": 0.7667,
+            "ndcg@5": 0.6918
+          },
+          "10": {
+            "recall@10": 0.95,
+            "mrr": 0.7667,
+            "ndcg@10": 0.7844
+          }
+        },
+        "conceptual": {
+          "5": {
+            "recall@5": 0.4333,
+            "mrr": 0.64,
+            "ndcg@5": 0.4325
+          },
+          "10": {
+            "recall@10": 0.6833,
+            "mrr": 0.64,
+            "ndcg@10": 0.5469
+          }
+        },
+        "exact_keyword": {
+          "5": {
+            "recall@5": 0.9,
+            "mrr": 0.75,
+            "ndcg@5": 0.7888
+          },
+          "10": {
+            "recall@10": 1.0,
+            "mrr": 0.75,
+            "ndcg@10": 0.8324
+          }
+        },
+        "paraphrase": {
+          "5": {
+            "recall@5": 0.7667,
+            "mrr": 0.5167,
+            "ndcg@5": 0.5295
+          },
+          "10": {
+            "recall@10": 0.9333,
+            "mrr": 0.5167,
+            "ndcg@10": 0.6038
+          }
+        }
+      },
+      "failure_cases": [
+        {
+          "query_id": "q007",
+          "query": "What is OWAMP used for in the perfSONAR mesh?",
+          "category": "acronym",
+          "recall@10": 0.5,
+          "rr": 0.3333,
+          "rationale": "Manually labelled relevant chunks: [7, 8]"
+        },
+        {
+          "query_id": "q009",
+          "query": "What is MEC and how is it used in the Pong experiment?",
+          "category": "acronym",
+          "recall@10": 0.3333,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [55, 56, 57]"
+        },
+        {
+          "query_id": "q011",
+          "query": "How does the system detect anomalies from active measurements in the research network?",
+          "category": "conceptual",
+          "recall@10": 0.25,
+          "rr": 0.2,
+          "rationale": "Manually labelled relevant chunks: [2, 5, 6, 9]"
+        },
+        {
+          "query_id": "q012",
+          "query": "How is a network fault localized to a path element using traceroute data?",
+          "category": "conceptual",
+          "recall@10": 0.5,
+          "rr": 0.5,
+          "rationale": "Manually labelled relevant chunks: [13, 19, 20, 21]"
+        },
+        {
+          "query_id": "q013",
+          "query": "Why is the network anomaly system evaluated against operator tickets and planted faults?",
+          "category": "conceptual",
+          "recall@10": 0.6667,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [25, 26, 32]"
+        },
+        {
+          "query_id": "q016",
+          "query": "How can a research network narrow down where packet loss is happening without owning the infrastructure?",
+          "category": "paraphrase",
+          "recall@10": 0.6667,
+          "rr": 0.25,
+          "rationale": "Manually labelled relevant chunks: [2, 3, 39]"
+        },
+        {
+          "query_id": "q023",
+          "query": "Compare the Cloud and Edge architectures used for multi-party Pong gaming.",
+          "category": "comparison",
+          "recall@10": 0.75,
+          "rr": 0.3333,
+          "rationale": "Manually labelled relevant chunks: [56, 57, 59, 61]"
+        }
+      ],
+      "per_query": [
+        {
+          "query_id": "q001",
+          "query": "perfSONAR network tomography fault localization active measurements",
+          "category": "exact_keyword",
+          "latency_ms": 10.801,
+          "retrieved_ids": [
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "8e04cfe346ec48ea8b6a70c5017da71ddc71725373a428f772a64a7d82b1e86c",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6797
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6797
+            }
+          }
+        },
+        {
+          "query_id": "q002",
+          "query": "OWAMP packet loss test cadence per host pair",
+          "category": "exact_keyword",
+          "latency_ms": 8.517,
+          "retrieved_ids": [
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "4ca1914e908a283b3b70b80e6607bb8b7276815daa8b70528da3bc0da0ea83a7",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c",
+            "c1e1575073f60fc5d0931fb8312467c2a64df8dc2f64858ad7964d5de3bfcbc3",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q003",
+          "query": "AdvantEDGE Pong web game Multi-access Edge Computing",
+          "category": "exact_keyword",
+          "latency_ms": 10.216,
+          "retrieved_ids": [
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "2a991584d0f39ddebffa21b655ba5998b3817a303b3bf491799de495e6210438",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "76cb6890705df20b066685a5afea6a55396d5d5f502b2b3fe849124be7c9158a",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q004",
+          "query": "DeepWalk edge weights traceroute embedding centroid score",
+          "category": "exact_keyword",
+          "latency_ms": 9.839,
+          "retrieved_ids": [
+            "facb4b32c9f427af4f7e4f826d0084e2ea18ae450cec3a9587f9044afaad82d0",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "7b3cc5962c676d66202e12e201eaa2c45554813dafd8d88885ca17ff0d40015f",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "83f90c0964d5e347dc8f16854c0f7503dedd54457a517cc96a00464253446772",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q005",
+          "query": "frame lag paddle hit rate direction disagreement score disagreement Pong",
+          "category": "exact_keyword",
+          "latency_ms": 9.841,
+          "retrieved_ids": [
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.25,
+              "ndcg@5": 0.2641
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.25,
+              "ndcg@10": 0.4825
+            }
+          }
+        },
+        {
+          "query_id": "q006",
+          "query": "What does WLCG stand for and what problem affected its site pairs?",
+          "category": "acronym",
+          "latency_ms": 10.608,
+          "retrieved_ids": [
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "c1e1575073f60fc5d0931fb8312467c2a64df8dc2f64858ad7964d5de3bfcbc3",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "2c6887c3c098cc7f69287dc6b8cfdbe2b21067c3d9f424b727146bb78897c400",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.3333,
+              "ndcg@5": 0.5
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.3333,
+              "ndcg@10": 0.5
+            }
+          }
+        },
+        {
+          "query_id": "q007",
+          "query": "What is OWAMP used for in the perfSONAR mesh?",
+          "category": "acronym",
+          "latency_ms": 9.765,
+          "retrieved_ids": [
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89",
+            "6c381609f57da259119c4fe588d41241bb239934da080e9725619d01b38547b6",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.3333,
+              "ndcg@5": 0.3066
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 0.3333,
+              "ndcg@10": 0.3066
+            }
+          }
+        },
+        {
+          "query_id": "q008",
+          "query": "What does RLP mean among the triage outcomes?",
+          "category": "acronym",
+          "latency_ms": 9.66,
+          "retrieved_ids": [
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6241
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6241
+            }
+          }
+        },
+        {
+          "query_id": "q009",
+          "query": "What is MEC and how is it used in the Pong experiment?",
+          "category": "acronym",
+          "latency_ms": 8.614,
+          "retrieved_ids": [
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "2a991584d0f39ddebffa21b655ba5998b3817a303b3bf491799de495e6210438",
+            "76cb6890705df20b066685a5afea6a55396d5d5f502b2b3fe849124be7c9158a",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 1.0,
+              "ndcg@5": 0.4693
+            },
+            "10": {
+              "recall@10": 0.3333,
+              "rr": 1.0,
+              "ndcg@10": 0.4693
+            }
+          }
+        },
+        {
+          "query_id": "q010",
+          "query": "What role does the UPF play in the distributed gaming architecture?",
+          "category": "acronym",
+          "latency_ms": 10.211,
+          "retrieved_ids": [
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q011",
+          "query": "How does the system detect anomalies from active measurements in the research network?",
+          "category": "conceptual",
+          "latency_ms": 10.36,
+          "retrieved_ids": [
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.25,
+              "rr": 0.2,
+              "ndcg@5": 0.151
+            },
+            "10": {
+              "recall@10": 0.25,
+              "rr": 0.2,
+              "ndcg@10": 0.151
+            }
+          }
+        },
+        {
+          "query_id": "q012",
+          "query": "How is a network fault localized to a path element using traceroute data?",
+          "category": "conceptual",
+          "latency_ms": 10.203,
+          "retrieved_ids": [
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+            "46319729cace1bb641ea4441b7ce300989171780d0d1ab19f5116e4bf54b97fa",
+            "4ca1914e908a283b3b70b80e6607bb8b7276815daa8b70528da3bc0da0ea83a7",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.25,
+              "rr": 0.5,
+              "ndcg@5": 0.2463
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 0.5,
+              "ndcg@10": 0.3695
+            }
+          }
+        },
+        {
+          "query_id": "q013",
+          "query": "Why is the network anomaly system evaluated against operator tickets and planted faults?",
+          "category": "conceptual",
+          "latency_ms": 11.52,
+          "retrieved_ids": [
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "2c6887c3c098cc7f69287dc6b8cfdbe2b21067c3d9f424b727146bb78897c400",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 1.0,
+              "ndcg@5": 0.4693
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 1.0,
+              "ndcg@10": 0.6257
+            }
+          }
+        },
+        {
+          "query_id": "q014",
+          "query": "How does distributed edge gaming keep game state consistent between players?",
+          "category": "conceptual",
+          "latency_ms": 10.08,
+          "retrieved_ids": [
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.5,
+              "ndcg@5": 0.2961
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.5882
+            }
+          }
+        },
+        {
+          "query_id": "q015",
+          "query": "Why does severe asymmetric latency break consistency in the edge architecture?",
+          "category": "conceptual",
+          "latency_ms": 10.482,
+          "retrieved_ids": [
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q016",
+          "query": "How can a research network narrow down where packet loss is happening without owning the infrastructure?",
+          "category": "paraphrase",
+          "latency_ms": 11.626,
+          "retrieved_ids": [
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "358e415e17ea7b4a5042cf5f05e5f5685cab887bd48f1ef7ba068b8fb02fd421",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 0.25,
+              "ndcg@5": 0.2021
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 0.25,
+              "ndcg@10": 0.3693
+            }
+          }
+        },
+        {
+          "query_id": "q017",
+          "query": "What happens when a detected path shift is not accompanied by performance degradation?",
+          "category": "paraphrase",
+          "latency_ms": 10.27,
+          "retrieved_ids": [
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "4932cd347d5ff54cb7a35b330a3eb36c4ae53e8bcb3052b691969f129288990c",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6309
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6309
+            }
+          }
+        },
+        {
+          "query_id": "q018",
+          "query": "How does the Edge version of Pong perform compared with the Cloud version as latency increases?",
+          "category": "paraphrase",
+          "latency_ms": 10.787,
+          "retrieved_ids": [
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.3333,
+              "ndcg@5": 0.5706
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.3333,
+              "ndcg@10": 0.5706
+            }
+          }
+        },
+        {
+          "query_id": "q019",
+          "query": "What limitations affect the attribution method in the network anomaly paper?",
+          "category": "paraphrase",
+          "latency_ms": 9.633,
+          "retrieved_ids": [
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "f78d70362c3671d92afba1ac845bc6921b5f5406ae44aea7c2275db95ba356be",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "2aac5101441c9f3ee02a358692129638e0e3ec4f589425ea01664c8b7b2ec0a0",
+            "2a3af0cea94082af299e0382f5d6b6368fecd7f7aadd568c0f66e2b5183f2715"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6309
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6309
+            }
+          }
+        },
+        {
+          "query_id": "q020",
+          "query": "How is the game state synced when a player moves to a new access point?",
+          "category": "paraphrase",
+          "latency_ms": 9.946,
+          "retrieved_ids": [
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "2a991584d0f39ddebffa21b655ba5998b3817a303b3bf491799de495e6210438"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 1.0,
+              "ndcg@5": 0.6131
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8175
+            }
+          }
+        },
+        {
+          "query_id": "q021",
+          "query": "Compare Cloud and Edge frame lag under increasing configured latency.",
+          "category": "comparison",
+          "latency_ms": 10.261,
+          "retrieved_ids": [
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q022",
+          "query": "Compare the detection and localization approach with Pingmesh data-centre tomography.",
+          "category": "comparison",
+          "latency_ms": 10.042,
+          "retrieved_ids": [
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "7b3cc5962c676d66202e12e201eaa2c45554813dafd8d88885ca17ff0d40015f"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6509
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6509
+            }
+          }
+        },
+        {
+          "query_id": "q023",
+          "query": "Compare the Cloud and Edge architectures used for multi-party Pong gaming.",
+          "category": "comparison",
+          "latency_ms": 10.463,
+          "retrieved_ids": [
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.25,
+              "rr": 0.3333,
+              "ndcg@5": 0.1952
+            },
+            "10": {
+              "recall@10": 0.75,
+              "rr": 0.3333,
+              "ndcg@10": 0.4644
+            }
+          }
+        },
+        {
+          "query_id": "q024",
+          "query": "Compare the relative delay threshold and packet loss threshold used in reporting.",
+          "category": "comparison",
+          "latency_ms": 10.356,
+          "retrieved_ids": [
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+            "39c8604aabbc05e44808f6423d79d2a48637258b4dfea317d435ac931827ad72",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "9b4a04ad855f0fdc00bafef3452518aab65cebac8d726ac33a3668f66e96173b",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "485afd1111c8c3be063c4c6d629db9955b952c0eb787ccd464e76dbb12be755f",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "4570f4efaea769d7da1a2c7faed605a8e9ef77d6e65b24eaa39c974bc84fc7d3"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q025",
+          "query": "Compare how Cloud and Edge Pong behave under asymmetric latency and jitter.",
+          "category": "comparison",
+          "latency_ms": 9.898,
+          "retrieved_ids": [
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 1.0,
+              "ndcg@5": 0.6131
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8066
+            }
+          }
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "metrics": {
+        "5": {
+          "recall@5": 0.7367,
+          "mrr": 0.73,
+          "ndcg@5": 0.6726
+        },
+        "10": {
+          "recall@10": 0.91,
+          "mrr": 0.7481,
+          "ndcg@10": 0.753
+        }
+      },
+      "latency_ms_mean": 1279.758,
+      "latency_ms_p95": 1285.155,
+      "by_category": {
+        "acronym": {
+          "5": {
+            "recall@5": 0.7333,
+            "mrr": 0.7,
+            "ndcg@5": 0.6816
+          },
+          "10": {
+            "recall@10": 0.9,
+            "mrr": 0.7286,
+            "ndcg@10": 0.7559
+          }
+        },
+        "comparison": {
+          "5": {
+            "recall@5": 0.9,
+            "mrr": 0.8,
+            "ndcg@5": 0.8024
+          },
+          "10": {
+            "recall@10": 1.0,
+            "mrr": 0.8,
+            "ndcg@10": 0.8549
+          }
+        },
+        "conceptual": {
+          "5": {
+            "recall@5": 0.3167,
+            "mrr": 0.5,
+            "ndcg@5": 0.3384
+          },
+          "10": {
+            "recall@10": 0.7833,
+            "mrr": 0.5619,
+            "ndcg@10": 0.5502
+          }
+        },
+        "exact_keyword": {
+          "5": {
+            "recall@5": 0.8667,
+            "mrr": 0.85,
+            "ndcg@5": 0.7781
+          },
+          "10": {
+            "recall@10": 0.9333,
+            "mrr": 0.85,
+            "ndcg@10": 0.8115
+          }
+        },
+        "paraphrase": {
+          "5": {
+            "recall@5": 0.8667,
+            "mrr": 0.8,
+            "ndcg@5": 0.7627
+          },
+          "10": {
+            "recall@10": 0.9333,
+            "mrr": 0.8,
+            "ndcg@10": 0.7923
+          }
+        }
+      },
+      "failure_cases": [
+        {
+          "query_id": "q001",
+          "query": "perfSONAR network tomography fault localization active measurements",
+          "category": "exact_keyword",
+          "recall@10": 0.6667,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [1, 2, 5]"
+        },
+        {
+          "query_id": "q007",
+          "query": "What is OWAMP used for in the perfSONAR mesh?",
+          "category": "acronym",
+          "recall@10": 0.5,
+          "rr": 0.1429,
+          "rationale": "Manually labelled relevant chunks: [7, 8]"
+        },
+        {
+          "query_id": "q011",
+          "query": "How does the system detect anomalies from active measurements in the research network?",
+          "category": "conceptual",
+          "recall@10": 0.5,
+          "rr": 0.1429,
+          "rationale": "Manually labelled relevant chunks: [2, 5, 6, 9]"
+        },
+        {
+          "query_id": "q012",
+          "query": "How is a network fault localized to a path element using traceroute data?",
+          "category": "conceptual",
+          "recall@10": 0.75,
+          "rr": 0.5,
+          "rationale": "Manually labelled relevant chunks: [13, 19, 20, 21]"
+        },
+        {
+          "query_id": "q013",
+          "query": "Why is the network anomaly system evaluated against operator tickets and planted faults?",
+          "category": "conceptual",
+          "recall@10": 0.6667,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [25, 26, 32]"
+        },
+        {
+          "query_id": "q016",
+          "query": "How can a research network narrow down where packet loss is happening without owning the infrastructure?",
+          "category": "paraphrase",
+          "recall@10": 0.6667,
+          "rr": 1.0,
+          "rationale": "Manually labelled relevant chunks: [2, 3, 39]"
+        }
+      ],
+      "per_query": [
+        {
+          "query_id": "q001",
+          "query": "perfSONAR network tomography fault localization active measurements",
+          "category": "exact_keyword",
+          "latency_ms": 2306.205,
+          "retrieved_ids": [
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "8e04cfe346ec48ea8b6a70c5017da71ddc71725373a428f772a64a7d82b1e86c",
+            "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 1.0,
+              "ndcg@5": 0.4693
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 1.0,
+              "ndcg@10": 0.6364
+            }
+          }
+        },
+        {
+          "query_id": "q002",
+          "query": "OWAMP packet loss test cadence per host pair",
+          "category": "exact_keyword",
+          "latency_ms": 1226.953,
+          "retrieved_ids": [
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "46319729cace1bb641ea4441b7ce300989171780d0d1ab19f5116e4bf54b97fa",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "4ca1914e908a283b3b70b80e6607bb8b7276815daa8b70528da3bc0da0ea83a7",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q003",
+          "query": "AdvantEDGE Pong web game Multi-access Edge Computing",
+          "category": "exact_keyword",
+          "latency_ms": 1235.403,
+          "retrieved_ids": [
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "76cb6890705df20b066685a5afea6a55396d5d5f502b2b3fe849124be7c9158a",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.9197
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.9197
+            }
+          }
+        },
+        {
+          "query_id": "q004",
+          "query": "DeepWalk edge weights traceroute embedding centroid score",
+          "category": "exact_keyword",
+          "latency_ms": 1222.831,
+          "retrieved_ids": [
+            "facb4b32c9f427af4f7e4f826d0084e2ea18ae450cec3a9587f9044afaad82d0",
+            "7b3cc5962c676d66202e12e201eaa2c45554813dafd8d88885ca17ff0d40015f",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "a655104370eca8312dac8ba2346d8b47c759970bb91c3f57c2bd5f2593da40af"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q005",
+          "query": "frame lag paddle hit rate direction disagreement score disagreement Pong",
+          "category": "exact_keyword",
+          "latency_ms": 1214.657,
+          "retrieved_ids": [
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.25,
+              "ndcg@5": 0.5013
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.25,
+              "ndcg@10": 0.5013
+            }
+          }
+        },
+        {
+          "query_id": "q006",
+          "query": "What does WLCG stand for and what problem affected its site pairs?",
+          "category": "acronym",
+          "latency_ms": 1242.472,
+          "retrieved_ids": [
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "c1e1575073f60fc5d0931fb8312467c2a64df8dc2f64858ad7964d5de3bfcbc3",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "facb4b32c9f427af4f7e4f826d0084e2ea18ae450cec3a9587f9044afaad82d0"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q007",
+          "query": "What is OWAMP used for in the perfSONAR mesh?",
+          "category": "acronym",
+          "latency_ms": 1222.146,
+          "retrieved_ids": [
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.0,
+              "rr": 0.0,
+              "ndcg@5": 0.0
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 0.1429,
+              "ndcg@10": 0.2044
+            }
+          }
+        },
+        {
+          "query_id": "q008",
+          "query": "What does RLP mean among the triage outcomes?",
+          "category": "acronym",
+          "latency_ms": 1285.155,
+          "retrieved_ids": [
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "347536c54e0204a14f25e2048663ab87620af48cc73ffcad8456ce5ff454845d",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "4570f4efaea769d7da1a2c7faed605a8e9ef77d6e65b24eaa39c974bc84fc7d3",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q009",
+          "query": "What is MEC and how is it used in the Pong experiment?",
+          "category": "acronym",
+          "latency_ms": 1226.196,
+          "retrieved_ids": [
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "2a991584d0f39ddebffa21b655ba5998b3817a303b3bf491799de495e6210438",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "76cb6890705df20b066685a5afea6a55396d5d5f502b2b3fe849124be7c9158a",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.6667,
+              "rr": 0.5,
+              "ndcg@5": 0.5307
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6979
+            }
+          }
+        },
+        {
+          "query_id": "q010",
+          "query": "What role does the UPF play in the distributed gaming architecture?",
+          "category": "acronym",
+          "latency_ms": 1281.718,
+          "retrieved_ids": [
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "b03ebf8ef584605eaacf5ffbc33647c1089a37d97143fa3f304453329c226b79",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.8772
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8772
+            }
+          }
+        },
+        {
+          "query_id": "q011",
+          "query": "How does the system detect anomalies from active measurements in the research network?",
+          "category": "conceptual",
+          "latency_ms": 1226.944,
+          "retrieved_ids": [
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "c776016373697b423c691a7c635d5658678039c1e9671dda67ad07932dc7ec04",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.0,
+              "rr": 0.0,
+              "ndcg@5": 0.0
+            },
+            "10": {
+              "recall@10": 0.5,
+              "rr": 0.1429,
+              "ndcg@10": 0.243
+            }
+          }
+        },
+        {
+          "query_id": "q012",
+          "query": "How is a network fault localized to a path element using traceroute data?",
+          "category": "conceptual",
+          "latency_ms": 1240.23,
+          "retrieved_ids": [
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "4ca1914e908a283b3b70b80e6607bb8b7276815daa8b70528da3bc0da0ea83a7",
+            "347536c54e0204a14f25e2048663ab87620af48cc73ffcad8456ce5ff454845d",
+            "aab53d90773b6221ffada8ffdec19b3f688f02d7b92aba51ec9a19b37c426f10",
+            "46319729cace1bb641ea4441b7ce300989171780d0d1ab19f5116e4bf54b97fa",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.75,
+              "rr": 0.5,
+              "ndcg@5": 0.6096
+            },
+            "10": {
+              "recall@10": 0.75,
+              "rr": 0.5,
+              "ndcg@10": 0.6096
+            }
+          }
+        },
+        {
+          "query_id": "q013",
+          "query": "Why is the network anomaly system evaluated against operator tickets and planted faults?",
+          "category": "conceptual",
+          "latency_ms": 1246.172,
+          "retrieved_ids": [
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4",
+            "2c6887c3c098cc7f69287dc6b8cfdbe2b21067c3d9f424b727146bb78897c400",
+            "db166aa6dcff84186009879bbbc4a6409a58520e0ee0567b82cf8b6fef153a6a"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 1.0,
+              "ndcg@5": 0.4693
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 1.0,
+              "ndcg@10": 0.6105
+            }
+          }
+        },
+        {
+          "query_id": "q014",
+          "query": "How does distributed edge gaming keep game state consistent between players?",
+          "category": "conceptual",
+          "latency_ms": 1255.184,
+          "retrieved_ids": [
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.0,
+              "rr": 0.0,
+              "ndcg@5": 0.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.1667,
+              "ndcg@10": 0.4565
+            }
+          }
+        },
+        {
+          "query_id": "q015",
+          "query": "Why does severe asymmetric latency break consistency in the edge architecture?",
+          "category": "conceptual",
+          "latency_ms": 1243.062,
+          "retrieved_ids": [
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 1.0,
+              "ndcg@5": 0.6131
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8316
+            }
+          }
+        },
+        {
+          "query_id": "q016",
+          "query": "How can a research network narrow down where packet loss is happening without owning the infrastructure?",
+          "category": "paraphrase",
+          "latency_ms": 1216.033,
+          "retrieved_ids": [
+            "d3901955725ed874ed6eb57f096d7068eded3ff63c93ee060686a6c4dbbc071b",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "39c8604aabbc05e44808f6423d79d2a48637258b4dfea317d435ac931827ad72",
+            "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.3333,
+              "rr": 1.0,
+              "ndcg@5": 0.4693
+            },
+            "10": {
+              "recall@10": 0.6667,
+              "rr": 1.0,
+              "ndcg@10": 0.6173
+            }
+          }
+        },
+        {
+          "query_id": "q017",
+          "query": "What happens when a detected path shift is not accompanied by performance degradation?",
+          "category": "paraphrase",
+          "latency_ms": 1211.459,
+          "retrieved_ids": [
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "cff1914f2f7ceb4eaabf078e9bf1fdabaf441d64676c3a84126575732a6a3b76",
+            "477526b8ec31ee9d6e65eedba197545e971be6841b37b49720f8191a70efab90",
+            "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "83f90c0964d5e347dc8f16854c0f7503dedd54457a517cc96a00464253446772",
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q018",
+          "query": "How does the Edge version of Pong perform compared with the Cloud version as latency increases?",
+          "category": "paraphrase",
+          "latency_ms": 1230.371,
+          "retrieved_ids": [
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6934
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6934
+            }
+          }
+        },
+        {
+          "query_id": "q019",
+          "query": "What limitations affect the attribution method in the network anomaly paper?",
+          "category": "paraphrase",
+          "latency_ms": 1233.702,
+          "retrieved_ids": [
+            "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+            "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9",
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32",
+            "5c120a51b9a987ddcd38d1b26c2c73c172163af6cd1c490154f1144e4bb28206",
+            "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89",
+            "f78d70362c3671d92afba1ac845bc6921b5f5406ae44aea7c2275db95ba356be",
+            "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+            "39c8604aabbc05e44808f6423d79d2a48637258b4dfea317d435ac931827ad72",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q020",
+          "query": "How is the game state synced when a player moves to a new access point?",
+          "category": "paraphrase",
+          "latency_ms": 1223.478,
+          "retrieved_ids": [
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "1288df0bf602b67eddbe9dce5472a19469ef3dc745a1e7c353c8f599005fb7c3",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6509
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6509
+            }
+          }
+        },
+        {
+          "query_id": "q021",
+          "query": "Compare Cloud and Edge frame lag under increasing configured latency.",
+          "category": "comparison",
+          "latency_ms": 1253.043,
+          "retrieved_ids": [
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "b756198214ddfe17e3d806732ecdabfa5aff4fc3199d82ac7b403d8d1a8cae3e",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q022",
+          "query": "Compare the detection and localization approach with Pingmesh data-centre tomography.",
+          "category": "comparison",
+          "latency_ms": 1240.567,
+          "retrieved_ids": [
+            "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+            "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+            "b2160938d4149b0fe2215bee20aa7aabcd609a82ee9e43c043308f914b8c2417",
+            "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+            "413691a28fd9485977f31ffa9f3d8429aabda7ca9d6c608bbdd46827b2f05379",
+            "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+            "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+            "2354db4eee8c322564f19cbe7e1a34d6bf2da8dd72a52eadc90eb05c5ff5bbad",
+            "8904e5c24243336d423d6d12d2614a9b535daf659e34d90ea843f2e9098ab441",
+            "7b3cc5962c676d66202e12e201eaa2c45554813dafd8d88885ca17ff0d40015f"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 0.5,
+              "ndcg@5": 0.6934
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.6934
+            }
+          }
+        },
+        {
+          "query_id": "q023",
+          "query": "Compare the Cloud and Edge architectures used for multi-party Pong gaming.",
+          "category": "comparison",
+          "latency_ms": 1249.125,
+          "retrieved_ids": [
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "c458292ee784d5dfc9483f4da96439f109d425cc452db79a72ba0a9ff49aa7d2",
+            "1ec70b4a2b71459914087925ce47fc083cd3b42f5a9556ef65eb088894987fb6",
+            "5f93a4a995f420f0365fa6eed4da761bbd564e4501c1ca50fb9b1bdd89157855",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "fdfa9b9be9152435476204027eef2859df13d317998a96eeb590d79a3b3fb44b"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 0.5,
+              "rr": 0.5,
+              "ndcg@5": 0.4415
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 0.5,
+              "ndcg@10": 0.7037
+            }
+          }
+        },
+        {
+          "query_id": "q024",
+          "query": "Compare the relative delay threshold and packet loss threshold used in reporting.",
+          "category": "comparison",
+          "latency_ms": 1223.819,
+          "retrieved_ids": [
+            "39c8604aabbc05e44808f6423d79d2a48637258b4dfea317d435ac931827ad72",
+            "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+            "4570f4efaea769d7da1a2c7faed605a8e9ef77d6e65b24eaa39c974bc84fc7d3",
+            "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a",
+            "485afd1111c8c3be063c4c6d629db9955b952c0eb787ccd464e76dbb12be755f",
+            "14f2d4ea2dadb2901b4e50d80797bde299112535d25cb13a36d82b113aa93043",
+            "9b4a04ad855f0fdc00bafef3452518aab65cebac8d726ac33a3668f66e96173b",
+            "4248e5e5db19249f85b997f193ee1d7339dc2b17e2a801576762b89361918338",
+            "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+            "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 1.0
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 1.0
+            }
+          }
+        },
+        {
+          "query_id": "q025",
+          "query": "Compare how Cloud and Edge Pong behave under asymmetric latency and jitter.",
+          "category": "comparison",
+          "latency_ms": 1237.037,
+          "retrieved_ids": [
+            "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+            "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d",
+            "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+            "79b67caa4b92c1674beb08d3d50467adf2ba3cf10a5e669d486c62d35588b7f2",
+            "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+            "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+            "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+            "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+            "8ab19462870261ec702d1d9714f207368955d8cb101e41d2df29f085b2652533",
+            "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96"
+          ],
+          "metrics": {
+            "5": {
+              "recall@5": 1.0,
+              "rr": 1.0,
+              "ndcg@5": 0.8772
+            },
+            "10": {
+              "recall@10": 1.0,
+              "rr": 1.0,
+              "ndcg@10": 0.8772
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -17,6 +17,13 @@ def env_path(name: str, default: str) -> Path:
     return path
 
 
+def env_optional_float(name: str, default: float | None = None) -> float | None:
+    raw = os.getenv(name)
+    if raw is None or not raw.strip():
+        return default
+    return float(raw)
+
+
 @dataclass(frozen=True)
 class Settings:
     # LLM runtime & fallback
@@ -48,6 +55,33 @@ class Settings:
     rag_max_context_chars: int = int(
         os.getenv("RAG_MAX_CONTEXT_CHARS", "6000")
     )
+    rag_max_context_tokens: int = int(
+        os.getenv("RAG_MAX_CONTEXT_TOKENS", "3000")
+    )
+    rag_max_chunks: int = int(os.getenv("RAG_MAX_CHUNKS", "8"))
+    rag_min_top_score: float | None = env_optional_float(
+        "RAG_MIN_TOP_SCORE", None
+    )
+    rag_min_sources: int = int(os.getenv("RAG_MIN_SOURCES", "0"))
+
+    # Logging
+    log_level: str = os.getenv("LOG_LEVEL", "INFO")
+    log_format: str = os.getenv("LOG_FORMAT", "text")
+
+    # Evaluation
+    eval_queries_path: Path = env_path(
+        "EVAL_QUERIES_PATH", "data/evaluation/queries.jsonl"
+    )
+    eval_rag_path: Path = env_path(
+        "EVAL_RAG_PATH", "data/evaluation/rag_eval.jsonl"
+    )
+    reports_dir: Path = env_path("REPORTS_DIR", "reports")
+
+    # Chunking
+    chunk_tokenizer: str = os.getenv("CHUNK_TOKENIZER", "embedding")
+    chunk_target_tokens: int = int(os.getenv("CHUNK_TARGET_TOKENS", "350"))
+    chunk_max_tokens: int = int(os.getenv("CHUNK_MAX_TOKENS", "500"))
+    chunk_overlap_tokens: int = int(os.getenv("CHUNK_OVERLAP_TOKENS", "50"))
 
     # Data
     chunks_path: Path = env_path(
@@ -55,6 +89,13 @@ class Settings:
     )
     embeddings_path: Path = env_path(
         "DATA_EMBEDDINGS_PATH", "data/processed/embeddings.npy"
+    )
+    manifest_path: Path = env_path(
+        "DATA_MANIFEST_PATH", "data/manifest.csv"
+    )
+    embedding_manifest_path: Path = env_path(
+        "DATA_EMBEDDING_MANIFEST_PATH",
+        "data/processed/embedding_manifest.json",
     )
 
     # Retrieval models

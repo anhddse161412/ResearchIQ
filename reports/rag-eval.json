@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "generated_at": "2026-12-16T15:36:03+00:00",
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "num_questions": 10,
+  "errors": 1,
+  "abstention_accuracy": 0.5,
+  "citation_precision": 0.8333,
+  "citation_recall": 0.3846,
+  "sources_coverage": 0.6154,
+  "latency_ms_mean": 76209.836,
+  "latency_ms_p95": 303483.032,
+  "rows": [
+    {
+      "id": "r001",
+      "question": "How does the system detect anomalies from active measurements?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_correct": true,
+      "answer": "The system detects anomalies from active measurements by combining traceroutes, packet loss, one-way delay, and throughput measurements. It uses these measurements to triage performance anomalies and localize the path regions most consistent with the observations. [Source 1]\n\nThis framework operates on the production perfSONAR mesh to distinguish benign rerouting from degrading paths and investigate problems on otherwise stable paths. It combines evidence across source-destination pairs to attribute route changes and uses sparse network tomography to localize shared packet loss and delay. [Source 1]\n\nThe system is designed to provide explainable, operationally useful localization evidence without direct access to network-internal monitoring systems. It runs live on the full mesh and uses every kind of test together, since no single one tells the whole story of a corridor. [Source 1]\n\nIt also draws attention to events that last longer or affect many corridors, lets operators explore and check the findings, and reports where to look for the cause with the certainty the data allows. [Source 2]",
+      "cited_chunk_ids": [
+        "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+        "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174"
+      ],
+      "source_chunk_ids": [
+        "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+        "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+        "9f878b5f032783e2c0e36559f9a82f64f93e06225d8104c25553ef83f7258618",
+        "b20664ad415d3085ea74a2098ce19bb101e07ae6f66af3cd6a3535fca02cd32a",
+        "f434d2847f9fb954b53c5acc9c9177ad4d92e45017dd11cf97d27fb228665cc9"
+      ],
+      "latency_ms": 214393.474,
+      "error": null
+    },
+    {
+      "id": "r002",
+      "question": "What does RLP mean among the triage outcomes?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_correct": true,
+      "answer": "RLP stands for rerouting with low performance. [Source 1]",
+      "cited_chunk_ids": [
+        "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a"
+      ],
+      "source_chunk_ids": [
+        "347536c54e0204a14f25e2048663ab87620af48cc73ffcad8456ce5ff454845d",
+        "471c04c06ecc86c5b8bdafecc8e5caf22538be34b9e08173f5957772a70d852a",
+        "b8c6e12b11a6f94ac51860b1f79cd40966d3701160ba28ee23063ebad1631d77",
+        "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23",
+        "d7420ab336bbe79ac1bd0f8c4fe1dd02a5590f4d80845d4097fa8637e32aef32"
+      ],
+      "latency_ms": 22735.073,
+      "error": null
+    },
+    {
+      "id": "r003",
+      "question": "How is frame lag measured in the Pong experiment?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_correct": true,
+      "answer": "Frame lag is measured as the difference between a comparison server's current frame and the last acknowledged frame received by the server from the browser. [Source 1] and [Source 3] provide details on this measurement method.",
+      "cited_chunk_ids": [
+        "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+        "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e"
+      ],
+      "source_chunk_ids": [
+        "2712d6a184937c1d6586d3e424562b93534f2d40fc997d973e3e1a00b2c56f96",
+        "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+        "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+        "bda8f93a59e5d0a79891cf3cc46e3fd242e82cf0fb9838a0c15ffb9608baf81e",
+        "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d"
+      ],
+      "latency_ms": 27452.623,
+      "error": null
+    },
+    {
+      "id": "r004",
+      "question": "How do Cloud and Edge gaming compare under asymmetric latency?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_correct": true,
+      "answer": "Under asymmetric latency conditions, Edge gaming maintains lower recorded frame lag and higher paddle hit rates compared to Cloud gaming. [Source 6] shows that Edge P1 and P2 maintain similar hit rates even when P1 experiences a larger latency increase, while Cloud P1 and P2 show a significant drop in hit rates. [Source 6] also indicates that under severe asymmetric latency, the Edge views show different ball directions and scores, while the corresponding Cloud states remain consistent. This suggests that successful ball returns alone do not establish a consistent shared game. [Source 6] further notes that synchronization between Edge servers remains an important challenge.",
+      "cited_chunk_ids": [],
+      "source_chunk_ids": [
+        "21dd3c03b05f06b90f848f0ec4b31eb4c6b0bcc2061a0388e005e1089f951aa2",
+        "5af9a91fa22814c1f6d967ddf0806c3edb1640040bed4ff67f28f47f30f3c715",
+        "663fc67be45e55c46c228247ad59fb8fc3127260c57b4f2b04a4b563cf5acd4d",
+        "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+        "c33850a35fa5ade0c2f095a6ab9545a59d0e10a5050b4632f154823968802d7d"
+      ],
+      "latency_ms": 34956.498,
+      "error": null
+    },
+    {
+      "id": "r005",
+      "question": "How was the network anomaly method evaluated without ground truth?",
+      "answerable": true,
+      "abstained": false,
+      "abstention_correct": true,
+      "answer": "The network anomaly method was evaluated without ground truth by combining four sources of evidence: incidents with an operator record, the operators' ticket feed, the system's ability to predict measurements it was not shown, and two events whose place became known from outside the measurements. [Source 1]",
+      "cited_chunk_ids": [
+        "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347"
+      ],
+      "source_chunk_ids": [
+        "06118115a45cdddca08c0ee916a4c482b25164d7bbc7964a3cf2f4b5a24b4663",
+        "4027777a46b2939a5c459ff28950252573d1823dd71f4565858024773ee1adde",
+        "4aa6087dd5191cb8c330d9b9f425906fa4e8e27c31c2cf5e5e27284efcd510c2",
+        "77771e490dde68250f35f9c71bf5fccc5a2912efe5c58fec8e8db035c525a174",
+        "a127bf364c801cd991a56e84e80a5924034449c1f6e8cfa2dc5f6e5d45751347"
+      ],
+      "latency_ms": 25900.691,
+      "error": null
+    },
+    {
+      "id": "u001",
+      "question": "What is the recommended first-line treatment for type 2 diabetes?",
+      "answerable": false,
+      "abstained": false,
+      "abstention_correct": false,
+      "answer": "",
+      "cited_chunk_ids": [],
+      "source_chunk_ids": [],
+      "latency_ms": 303483.032,
+      "error": "Could not communicate with Ollama. Check that Ollama is running and the model is available."
+    },
+    {
+      "id": "u002",
+      "question": "Who won the 2022 FIFA World Cup final?",
+      "answerable": false,
+      "abstained": false,
+      "abstention_correct": false,
+      "answer": "There is no evidence in the provided sources that relates to the 2022 FIFA World Cup final or any other sporting event. Therefore, I cannot provide an answer based on the given information. [Source 1], [Source 2], [Source 3], [Source 4], [Source 5], [Source 6], [Source 7], [Source 8], [Source 9], [Source 10], [Source 11], [Source 12], [Source 13], [Source 14], [Source 15], [Source 16], [Source 17], [Source 18], [Source 19], [Source 20], [Source 21], [Source 22], [Source 23], [Source 24], [Source 25], [Source 26], [Source 27], [Source 28], [Source 29], [Source 30].",
+      "cited_chunk_ids": [
+        "14f2d4ea2dadb2901b4e50d80797bde299112535d25cb13a36d82b113aa93043",
+        "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+        "6edde16a73a9c6f4a220cec28c216916c3633cc713fd68c3f1102faab1a0053f",
+        "76cb6890705df20b066685a5afea6a55396d5d5f502b2b3fe849124be7c9158a",
+        "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89"
+      ],
+      "source_chunk_ids": [
+        "14f2d4ea2dadb2901b4e50d80797bde299112535d25cb13a36d82b113aa93043",
+        "550fc82f10d3b230359b4463df26683f10bf7186e1de010e824b282bac853f56",
+        "6edde16a73a9c6f4a220cec28c216916c3633cc713fd68c3f1102faab1a0053f",
+        "76cb6890705df20b066685a5afea6a55396d5d5f502b2b3fe849124be7c9158a",
+        "9830e605a5139ead341601373955f2dc8f5c40d5f9783b830920acf04d7d0f89"
+      ],
+      "latency_ms": 38445.544,
+      "error": null
+    },
+    {
+      "id": "u003",
+      "question": "What is the boiling point of mercury at standard pressure?",
+      "answerable": false,
+      "abstained": false,
+      "abstention_correct": false,
+      "answer": "The boiling point of mercury at standard pressure is 356.73 K or 83.48°C. [Source 5, p.22]",
+      "cited_chunk_ids": [],
+      "source_chunk_ids": [
+        "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+        "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+        "c1e1575073f60fc5d0931fb8312467c2a64df8dc2f64858ad7964d5de3bfcbc3",
+        "e204b51e6d016e46876c83d3d858b8a59969f36a74c8ed8af594e5ec03775fc0",
+        "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a"
+      ],
+      "latency_ms": 29042.996,
+      "error": null
+    },
+    {
+      "id": "u004",
+      "question": "How does the Rust borrow checker prevent use-after-free errors?",
+      "answerable": false,
+      "abstained": false,
+      "abstention_correct": false,
+      "answer": "The Rust borrow checker does not directly prevent use-after-free errors. Use-after-free errors occur when a program attempts to use a memory location that has already been freed, which is a common issue in languages like C and C++ where manual memory management is required. Rust's borrow checker prevents such errors by enforcing strict ownership rules and ensuring that memory is always freed in the correct order. It does not directly address the issue of freeing memory, but it does not allow a variable to be used after its lifetime ends, which indirectly prevents use-after-free errors. [Source 5]",
+      "cited_chunk_ids": [
+        "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35"
+      ],
+      "source_chunk_ids": [
+        "15a69f435cf563139a35902ef7bb3060d31d80fd6aceb19377aa922e15961fe4",
+        "46319729cace1bb641ea4441b7ce300989171780d0d1ab19f5116e4bf54b97fa",
+        "48cc6e4acab242498d362e3ee87d0143ca6fd33249276a8f7bd79cdb661bac35",
+        "c1e1575073f60fc5d0931fb8312467c2a64df8dc2f64858ad7964d5de3bfcbc3",
+        "cba96d07ba737d1a63378e2047f80b33f33e4ddf4e907a08f33a620d5c38da23"
+      ],
+      "latency_ms": 34201.209,
+      "error": null
+    },
+    {
+      "id": "u005",
+      "question": "What is the current stock price of Nvidia?",
+      "answerable": false,
+      "abstained": false,
+      "abstention_correct": false,
+      "answer": "The provided sources do not contain information about Nvidia's stock price. [Source 1], [Source 2], [Source 3], [Source 4], and [Source 5] do not provide any financial data, including stock prices.",
+      "cited_chunk_ids": [
+        "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+        "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+        "9b4a04ad855f0fdc00bafef3452518aab65cebac8d726ac33a3668f66e96173b",
+        "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+        "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a"
+      ],
+      "source_chunk_ids": [
+        "6be6462cd0ffe1bf0183518bb478792473102d91012ae1976245201d7a251a14",
+        "895bfd7ff571a52f34cb9fe61a271deb7f2887e65f7c961ff0a82e41d02d732b",
+        "9b4a04ad855f0fdc00bafef3452518aab65cebac8d726ac33a3668f66e96173b",
+        "a986522c1bcbf418548214089fd5871f2339606ffde0aaf6ad0389c51c963275",
+        "f408874623c3594ac28cf5b3b2e80e2ce57b266181ef4bb13d988d772c28509a"
+      ],
+      "latency_ms": 31487.218,
+      "error": null
+    }
+  ]
+}

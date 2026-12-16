@@ -15,6 +15,10 @@ class Embedder(Protocol):
 class SentenceTransformerEmbedder:
     """Wrapper around sentence-transformers for dense text embeddings."""
 
+    # Stored in embedding_manifest.json so a stale index can be detected.
+    model_revision = "unknown"
+    normalized = True
+
     def __init__(self, model_name: str = "all-MiniLM-L6-v2") -> None:
         self.model_name = model_name
         self._model: Any = None

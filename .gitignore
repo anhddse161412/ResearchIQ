@@ -24,9 +24,19 @@ data/raw/
 data/processed/*.npy
 data/processed/*.jsonl
 data/processed/ingestion_report.json
+data/processed/embedding_manifest.json
+data/processed/manifest.csv
+data/processed/*.tmp
 
 # Logs
 *.log
+
+# Local-only Vietnamese documentation
+docs/
+researchiq_update.md
+
+# Local archive
+uv.zip
 
 # OS / IDE
 .DS_Store

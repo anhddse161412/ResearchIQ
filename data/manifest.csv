@@ -1,2 +1,3 @@
-source_file,title,year,doi,source_url,license,status
-paper_001.pdf,,,,,,pending
+source_file,title,year,doi,source_url,license,status,document_id,content_hash,page_count,chunk_count,chunker_version,error,updated_at
+Detecting and localizing network anomalies from end-to-end active measurements.pdf,Detecting and localizing network anomalies from end-to-end active measurements,,,,,completed,sha256:4f013969189489771ee30dc4496539babe562ea2a359058a5e3ff0cd5fe9f867,4f013969189489771ee30dc4496539babe562ea2a359058a5e3ff0cd5fe9f867,32,55,2,,2026-12-16T15:17:40+00:00
+Practical Evaluation of Distributed Multi-Party Online Gaming with Multi Access Edge Computing.pdf,Practical Evaluation of Distributed Multi-Party Online Gaming with Multi-Access Edge Computing,,,,,completed,sha256:1ad2270bffb4c6fd924e2944e69f03a9e4b774e6eb3ee9f7e1d00d27bcfcadb8,1ad2270bffb4c6fd924e2944e69f03a9e4b774e6eb3ee9f7e1d00d27bcfcadb8,11,19,2,,2026-12-16T15:17:40+00:00
